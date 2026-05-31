@@ -1,0 +1,6 @@
+{
+  "name": "Real - Minecraft Mod Downloader",
+  "description": "An elegant, interactive dashboard for downloading, installing, and managing Minecraft mods with real-time version tracking and compatibility validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
